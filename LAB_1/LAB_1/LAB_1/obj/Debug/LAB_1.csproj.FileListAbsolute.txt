@@ -1,0 +1,10 @@
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.csproj.AssemblyReference.cache
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.Form1.resources
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.Properties.Resources.resources
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.csproj.GenerateResource.cache
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.csproj.CoreCompileInputs.cache
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\bin\Debug\LAB_1.exe.config
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\bin\Debug\LAB_1.exe
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\bin\Debug\LAB_1.pdb
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.exe
+J:\Первый курс\Системное программирование\LAB_1\LAB_1\LAB_1\obj\Debug\LAB_1.pdb

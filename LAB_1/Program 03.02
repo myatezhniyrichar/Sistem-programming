@@ -1,0 +1,36 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ConsoleApp2
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Введите количество строк:");
+            int strok =Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите количество столбцов:");
+            int stolb =Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите количество строк:");
+            int strok1 = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Введите количесвто столбцов:");
+            int stolb1 = Convert.ToInt32(Console.ReadLine());
+            if (strok != strok1 && stolb != strok1)
+            {
+                Console.Write("Ошибка! Умножение невозможно");
+                return;
+            }
+            for (int i = 0; i < strok; i++)
+            {
+
+            }
+
+          
+
+
+        }
+    }
+}
