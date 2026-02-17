@@ -1,0 +1,92 @@
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.AssemblyReference.cache
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form1.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Properties.Resources.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.GenerateResource.cache
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.CoreCompileInputs.cache
+E:\C# Projects\LAB_2\LAB_2\bin\Debug\LAB_2.exe.config
+E:\C# Projects\LAB_2\LAB_2\bin\Debug\LAB_2.exe
+E:\C# Projects\LAB_2\LAB_2\bin\Debug\LAB_2.pdb
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form2.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form3.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form4.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form5.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form6.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.Form7.resources
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.exe
+E:\C# Projects\LAB_2\LAB_2\obj\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\bin\Debug\LAB_2.exe.config
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.exe
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\bin\Debug\LAB_2.exe
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\bin\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.csprojResolveAssemblyReference.cache
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form1.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form2.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form3.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form4.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form5.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form6.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Form7.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.Properties.Resources.resources
+\\itcorp.tech\Homes\Student\01969\02\Desktop\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.GenerateResource.Cache
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\bin\Debug\LAB_2.exe.config
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\bin\Debug\LAB_2.exe
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\bin\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.csprojResolveAssemblyReference.cache
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form1.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form2.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form3.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form4.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form5.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form6.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Form7.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.Properties.Resources.resources
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.GenerateResource.Cache
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.exe
+\\itcorp.tech\Homes\Student\01926\87\Documents\LAB_2\LAB_2\obj\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\bin\Debug\LAB_2.exe.config
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.exe
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\bin\Debug\LAB_2.exe
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\bin\Debug\LAB_2.pdb
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.csprojResolveAssemblyReference.cache
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form1.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form2.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form3.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form4.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form5.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form6.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Form7.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.Properties.Resources.resources
+\\itcorp.tech\Homes\Student\01962\97\Desktop\Бусько\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.GenerateResource.Cache
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\bin\Debug\LAB_2.exe.config
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\bin\Debug\LAB_2.exe
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\bin\Debug\LAB_2.pdb
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form1.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form2.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form3.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form4.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form5.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form6.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form7.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Properties.Resources.resources
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.exe
+C:\Users\User\Desktop\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.pdb
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\bin\Debug\LAB_2.exe.config
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.exe
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.pdb
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\bin\Debug\LAB_2.exe
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\bin\Debug\LAB_2.pdb
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.csprojResolveAssemblyReference.cache
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form1.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form2.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form3.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form4.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form5.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form6.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Form7.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.Properties.Resources.resources
+D:\ЛАБЫ\БУСЬКО\СИС ПРОГРАМ\LAB_2\LAB_2\obj\Debug\LAB_2.csproj.GenerateResource.Cache
